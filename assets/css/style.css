@@ -177,7 +177,11 @@ nav a:hover {
     align-items: center;
 }
 
-.hero img,
+.hero img {
+    border-radius: 12px;
+    aspect-ratio: 5 / 4;
+}
+
 .split img {
     border-radius: 20px;
     aspect-ratio: 5 / 4;
